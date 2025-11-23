@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Variáveis de cores personalizadas */
+:root {
+  --primary: #1e3a8a; /* Azul Royal/Marinho */
+  --secondary: #f8fafc; /* Cinza Claro */
+  --accent: #ea580c; /* Laranja Vibrante */
+  --text-dark: #000000;
+  --text-light: #ffffff;
+}
+
+/* Estilos globais */
+body {
+  background-color: var(--secondary);
+  color: var(--text-dark);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--primary);
+}
+
+/* Animações */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-bounce {
+  animation: bounce 1s infinite;
+}
